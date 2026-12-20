@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>A Dual Family Celebration · Engagement &amp; First Birthday</title>
+  <meta name="description" content="Invitation to our Sister's Engagement Celebration and Baby Girl's First Birthday Celebration.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFFBF7'/%3E%3Ccircle cx='13' cy='17' r='6.5' fill='none' stroke='%239D174D' stroke-width='2'/%3E%3Ccircle cx='19' cy='17' r='6.5' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Cpath d='M16 6l1.1 2.4 2.6.4-1.9 1.8.4 2.6L16 12l-2.2 1.2.4-2.6-1.9-1.8 2.6-.4z' fill='%23A23B2A'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./invitation-data.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to invitation details</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#hero" aria-label="Return to top of invitation">
+        <svg class="brand-monogram" width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="13" cy="18" r="6.2" stroke="#9D174D" stroke-width="1.8" />
+          <circle cx="19" cy="18" r="6.2" stroke="#D4AF37" stroke-width="1.8" />
+          <path d="M16 4.5l1.2 2.6 2.8.4-2 2 .5 2.8L16 11l-2.5 1.3.5-2.8-2-2 2.8-.4L16 4.5z" fill="#A23B2A" />
+        </svg>
+        <span class="brand-title" data-bind="meta.navTitle">Family Celebration</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Celebration sections">
+        <a class="nav-pill nav-pill--engagement" href="#engagement" data-nav-target="engagement">Engagement</a>
+        <a class="nav-pill nav-pill--birthday" href="#birthday" data-nav-target="birthday">1st Birthday</a>
+        <a class="nav-pill nav-pill--details" href="#details" data-nav-target="details">Schedule &amp; Venue</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div id="data-fallback-notice" class="container fallback-notice" role="status" hidden></div>
+
+    <!-- ====================================================================
+         SECTION 1: HERO DUAL-CELEBRATION BANNER
+         ==================================================================== -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-headline">
+      <div class="container">
+        <div class="hero-banner">
+          <!-- Ornamental Corner Filigree -->
+          <svg class="hero-corner hero-corner--tl" width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M4 44C4 21.9 21.9 4 44 4" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.55" />
+            <path d="M12 44C12 26.3 26.3 12 44 12" stroke="#9D174D" stroke-width="1" stroke-opacity="0.3" />
+            <circle cx="44" cy="4" r="2" fill="#D4AF37" fill-opacity="0.7" />
+          </svg>
+          <svg class="hero-corner hero-corner--br" width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M60 20C60 42.1 42.1 60 20 60" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.55" />
+            <path d="M52 20C52 37.7 37.7 52 20 52" stroke="#A23B2A" stroke-width="1" stroke-opacity="0.3" />
+            <circle cx="20" cy="60" r="2" fill="#D4AF37" fill-opacity="0.7" />
+          </svg>
+
+          <!-- Zone 1 (Top): Dual-Celebration Crest + Family Eyebrow + Badge -->
+          <div class="hero-zone-top">
+            <svg class="hero-crest" viewBox="0 0 200 56" fill="none" aria-hidden="true">
+              <!-- Botanical Sprigs Left & Right -->
+              <path d="M22 34C40 34 54 28 66 20" stroke="#85580A" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M36 33C38 26 44 23 50 24C46 29 41 32 36 33Z" fill="#FDF2F8" stroke="#9D174D" stroke-width="1.1" />
+              <path d="M49 27C52 21 57 18 62 19C59 24 54 26 49 27Z" fill="#FDF7E7" stroke="#85580A" stroke-width="1.1" />
+
+              <path d="M178 34C160 34 146 28 134 20" stroke="#85580A" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M164 33C162 26 156 23 150 24C154 29 159 32 164 33Z" fill="#FFF7ED" stroke="#A23B2A" stroke-width="1.1" />
+              <path d="M151 27C148 21 143 18 138 19C141 24 146 26 151 27Z" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.1" />
+
+              <!-- Intertwined Engagement Rings -->
+              <circle cx="91" cy="31" r="13.5" stroke="#9D174D" stroke-width="2" />
+              <circle cx="109" cy="31" r="13.5" stroke="#D4AF37" stroke-width="2" />
+              <path d="M91 17.5a13.5 13.5 0 0 1 9 3.4" stroke="#9D174D" stroke-width="2" stroke-linecap="round" />
+
+              <!-- 1st Birthday Celebration Star Crown at Apex -->
+              <path d="M100 3l1.9 4.2 4.5.7-3.2 3.2.8 4.5L100 13.4 96 15.6l.8-4.5-3.2-3.2 4.5-.7L100 3z" fill="#A23B2A" />
+              <circle cx="80" cy="14" r="2" fill="#0369A1" fill-opacity="0.7" />
+              <circle cx="120" cy="14" r="2" fill="#D4AF37" />
+            </svg>
+
+            <p class="hero-host-line" data-bind="meta.familyHostLine">With Joy &amp; Warmest Blessings from Our Family</p>
+            <p class="hero-badge" data-bind="meta.heroBadge">Two Cherished Milestones · One Joyous Celebration</p>
+          </div>
+
+          <!-- Zone 2 (Middle): Display Headline, Subheadline & Date/City Summary -->
+          <div class="hero-zone-middle">
+            <h1 id="hero-headline" class="hero-headline" data-bind="meta.heroHeadline">
+              A Ring of Forever &amp; A First Year of Wonder
+            </h1>
+            <p class="hero-subheadline" data-bind="meta.heroSubheadline">
+              Join us as we celebrate a heartfelt engagement and our little girl's very first birthday surrounded by family and friends.
+            </p>
+
+            <div class="hero-summary-strip" aria-label="Celebration date and location summary">
+              <div class="hero-summary-item">
+                <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="3" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <span data-bind="meta.sharedDateSummary">Saturday, Day Month Year</span>
+              </div>
+              <span class="hero-summary-sep" aria-hidden="true">·</span>
+              <div class="hero-summary-item">
+                <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11Z" />
+                  <circle cx="12" cy="10" r="2.3" />
+                </svg>
+                <span data-bind="meta.sharedCitySummary">Grand Ballroom · Venue Name, City</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 3 (Bottom): Dual Primary Celebration CTAs -->
+          <div class="hero-zone-bottom">
+            <a class="cta-btn cta-btn--engagement" href="#engagement">
+              <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9.5" cy="13.5" r="5" />
+                <circle cx="15" cy="13.5" r="5" />
+                <path d="M12 4.5l1.3 2.3h-2.6L12 4.5Z" />
+              </svg>
+              <span>Engagement Details</span>
+            </a>
+            <a class="cta-btn cta-btn--birthday" href="#birthday">
+              <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l1.6 3.5 3.8.5-2.8 2.7.7 3.8L12 11.7l-3.3 1.8.7-3.8-2.8-2.7 3.8-.5L12 3Z" />
+                <path d="M5 20h14M7 20v-3a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3" />
+              </svg>
+              <span>1st Birthday Party</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: SISTER'S ENGAGEMENT INVITATION (THEME A)
+         ==================================================================== -->
+    <section id="engagement" class="celebration-section section-engagement" aria-labelledby="engagement-heading">
+      <div class="container">
+        <div class="theme-card theme-card--engagement">
+          <div class="section-ornament" aria-hidden="true">
+            <svg width="260" height="58" viewBox="0 0 260 58" fill="none">
+              <!-- Botanical Arch & Intertwined Rings -->
+              <path d="M24 44C58 44 82 28 130 28C178 28 202 44 236 44" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.75" />
+              <path d="M44 42C52 35 60 33 68 35C62 41 53 43 44 42Z" fill="#FDF2F8" stroke="#9D174D" stroke-width="1.1" />
+              <path d="M73 36C79 30 87 29 94 31C89 36 81 37 73 36Z" fill="#FDF7E7" stroke="#85580A" stroke-width="1.1" />
+              <path d="M216 42C208 35 200 33 192 35C198 41 207 43 216 42Z" fill="#FDF2F8" stroke="#9D174D" stroke-width="1.1" />
+              <path d="M187 36C181 30 173 29 166 31C171 36 179 37 187 36Z" fill="#FDF7E7" stroke="#85580A" stroke-width="1.1" />
+              <circle cx="122" cy="24" r="11" fill="#FFFBF7" stroke="#9D174D" stroke-width="1.9" />
+              <circle cx="138" cy="24" r="11" fill="none" stroke="#D4AF37" stroke-width="1.9" />
+              <path d="M130 6l2.4 3.5h-4.8L130 6Z" fill="#9D174D" />
+            </svg>
+          </div>
+
+          <header class="section-header">
+            <p class="eyebrow eyebrow--engagement" data-bind="engagement.sectionLabel">Celebration I · The Engagement</p>
+            <h2 id="engagement-heading" class="section-title" data-bind="engagement.title">Sister's Engagement Ceremony</h2>
+            <p class="honoree-names honoree-names--engagement" data-bind="engagement.coupleNames">Sister's Name &amp; Fiancé's Name</p>
+            <p class="parents-line" data-bind="engagement.parentsLine">Daughter of [Parents' Names] &amp; Son of [Parents' Names]</p>
+            <p class="invitation-copy" data-bind="engagement.invitationMessage">
+              With grateful hearts and joyous anticipation, our families invite you to share an evening of blessings, music, and warm hospitality.
+            </p>
+          </header>
+
+          <!-- 4-Card Metadata Grid -->
+          <div class="meta-grid" aria-label="Engagement event details">
+            <article class="meta-card meta-card--engagement">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="3" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <h3 class="meta-label">Date</h3>
+              </div>
+              <p class="meta-value" data-bind="engagement.date">Saturday, Day Month Year</p>
+            </article>
+
+            <article class="meta-card meta-card--engagement">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <h3 class="meta-label">Time &amp; Ceremony</h3>
+              </div>
+              <p class="meta-value meta-value--tabular" data-bind="engagement.time">6:00 PM – 10:30 PM</p>
+              <p class="meta-subvalue" data-bind="engagement.ceremonyTime">Ring Ceremony at 7:15 PM</p>
+            </article>
+
+            <article class="meta-card meta-card--engagement">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11Z" />
+                  <circle cx="12" cy="10" r="2.3" />
+                </svg>
+                <h3 class="meta-label">Venue</h3>
+              </div>
+              <p class="meta-value" data-bind="engagement.venue.name">Venue Name · Emerald Hall</p>
+              <p class="meta-subvalue" data-bind="engagement.venue.address">123 Celebration Avenue, Neighborhood, City</p>
+              <p class="meta-note" data-bind="engagement.venue.landmark">Main Garden Entrance, Ground Level</p>
+              <div class="meta-map-slot" data-map-slot="engagement"></div>
+            </article>
+
+            <article class="meta-card meta-card--engagement">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5L12 14.4 7.5 16.8l.9-5L4.8 8.3l5-.7L12 3Z" />
+                </svg>
+                <h3 class="meta-label">Dress Code</h3>
+              </div>
+              <p class="meta-value" data-bind="engagement.dressCode">Festive Formal · Berry Rose, Champagne &amp; Ivory</p>
+            </article>
+          </div>
+
+          <!-- Ceremony Itinerary -->
+          <div class="sub-block" data-block="engagement-schedule">
+            <h3 class="sub-heading">Evening Itinerary</h3>
+            <ol class="itinerary-list itinerary-list--engagement" id="engagement-schedule-list"></ol>
+          </div>
+
+          <!-- Engagement Photo Slots -->
+          <div class="sub-block" data-block="engagement-photos">
+            <h3 class="sub-heading">Engagement Gallery</h3>
+            <div class="photo-grid" id="engagement-photos-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         DUAL-THEME ORNAMENTAL DIVIDER
+         ==================================================================== -->
+    <div class="container theme-divider" aria-hidden="true">
+      <svg width="320" height="40" viewBox="0 0 320 40" fill="none">
+        <path d="M12 20h116" stroke="#9D174D" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M192 20h116" stroke="#A23B2A" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M76 20c6-7 14-9 22-6-6 6-14 8-22 6Z" fill="#FDF2F8" stroke="#9D174D" stroke-opacity="0.65" stroke-width="1" />
+        <circle cx="232" cy="20" r="3" fill="#FFF7ED" stroke="#A23B2A" stroke-width="1.2" />
+        <circle cx="246" cy="20" r="2.2" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.1" />
+        <path d="M160 6l2.8 8.2L171 17l-8.2 2.8L160 28l-2.8-8.2L149 17l8.2-2.8L160 6Z" fill="#FDF7E7" stroke="#D4AF37" stroke-width="1.4" />
+        <circle cx="140" cy="20" r="2" fill="#D4AF37" />
+        <circle cx="180" cy="20" r="2" fill="#D4AF37" />
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 3: BABY GIRL'S 1ST BIRTHDAY CELEBRATION (THEME B)
+         ==================================================================== -->
+    <section id="birthday" class="celebration-section section-birthday" aria-labelledby="birthday-heading">
+      <div class="container">
+        <div class="theme-card theme-card--birthday">
+          <div class="section-ornament" aria-hidden="true">
+            <svg width="260" height="68" viewBox="0 0 260 68" fill="none">
+              <!-- Scalloped Bunting Garland -->
+              <path d="M18 16Q55 34 92 18Q130 34 168 18Q205 34 242 16" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.7" />
+              <path d="M36 23l8 11 9-9-17-2Z" fill="#FFF7ED" stroke="#A23B2A" stroke-width="1.1" />
+              <path d="M62 25l6 12 10-8-16-4Z" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.1" />
+              <path d="M198 25l-6 12-10-8 16-4Z" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.1" />
+              <path d="M224 23l-8 11-9-9 17-2Z" fill="#FFF7ED" stroke="#A23B2A" stroke-width="1.1" />
+
+              <!-- Centered "1st" Crown-Star Emblem -->
+              <path d="M114 26l4-10 12 7 12-7 4 10H114Z" fill="#FDF7E7" stroke="#D4AF37" stroke-width="1.5" stroke-linejoin="round" />
+              <circle cx="118" cy="14" r="2" fill="#A23B2A" />
+              <circle cx="130" cy="10" r="2.3" fill="#D4AF37" />
+              <circle cx="142" cy="14" r="2" fill="#0369A1" />
+              <rect x="108" y="30" width="44" height="28" rx="14" fill="#FFF7ED" stroke="#A23B2A" stroke-width="1.4" />
+              <text x="130" y="49" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#7C2D12">1st</text>
+            </svg>
+          </div>
+
+          <header class="section-header">
+            <div class="birthday-badge-row">
+              <p class="eyebrow eyebrow--birthday" data-bind="birthday.sectionLabel">Celebration II · First Birthday</p>
+              <span class="turning-one-pill" data-bind="birthday.turningAgeLabel">Turning One</span>
+            </div>
+            <h2 id="birthday-heading" class="section-title" data-bind="birthday.title">Baby Girl's First Birthday</h2>
+            <p class="honoree-names honoree-names--birthday" data-bind="birthday.babyName">Baby Girl's Name</p>
+            <p class="parents-line" data-bind="birthday.parentsLine">Adored Daughter of [Parents' Names]</p>
+            <p class="invitation-copy" data-bind="birthday.invitationMessage">
+              Twelve magical months of tiny giggles, first steps, and endless wonder! Come celebrate our sweet little girl turning one.
+            </p>
+          </header>
+
+          <!-- 4-Card Metadata Grid -->
+          <div class="meta-grid" aria-label="First birthday event details">
+            <article class="meta-card meta-card--birthday">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="3" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <h3 class="meta-label">Date</h3>
+              </div>
+              <p class="meta-value" data-bind="birthday.date">Saturday, Day Month Year</p>
+            </article>
+
+            <article class="meta-card meta-card--birthday">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <h3 class="meta-label">Party &amp; Cake Time</h3>
+              </div>
+              <p class="meta-value meta-value--tabular" data-bind="birthday.time">3:30 PM – 5:45 PM</p>
+              <p class="meta-subvalue" data-bind="birthday.cakeCuttingTime">Cake Cutting at 4:45 PM</p>
+            </article>
+
+            <article class="meta-card meta-card--birthday">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11Z" />
+                  <circle cx="12" cy="10" r="2.3" />
+                </svg>
+                <h3 class="meta-label">Venue</h3>
+              </div>
+              <p class="meta-value" data-bind="birthday.venue.name">Venue Name · Sunlit Courtyard</p>
+              <p class="meta-subvalue" data-bind="birthday.venue.address">123 Celebration Avenue, Neighborhood, City</p>
+              <p class="meta-note" data-bind="birthday.venue.landmark">East Pavilion overlooking the Lawn</p>
+              <div class="meta-map-slot" data-map-slot="birthday"></div>
+            </article>
+
+            <article class="meta-card meta-card--birthday">
+              <div class="meta-card-head">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l1.7 3.8 4.1.6-3 2.9.7 4.1L12 12.5l-3.5 1.9.7-4.1-3-2.9 4.1-.6L12 3Z" />
+                  <path d="M5 20h14" />
+                </svg>
+                <h3 class="meta-label">Theme &amp; Dress Code</h3>
+              </div>
+              <p class="meta-value" data-bind="birthday.themeNote">Blossom Garden &amp; Golden Stars</p>
+              <p class="meta-subvalue" data-bind="birthday.dressCode">Playful Pastels · Soft Peach, Buttercream &amp; Sky</p>
+            </article>
+          </div>
+
+          <!-- First-Year Milestones -->
+          <div class="sub-block" data-block="birthday-milestones">
+            <h3 class="sub-heading">Her First Year in Moments</h3>
+            <div class="milestones-grid" id="birthday-milestones-grid"></div>
+          </div>
+
+          <!-- Party Activities -->
+          <div class="sub-block" data-block="birthday-activities">
+            <h3 class="sub-heading">Party Highlights</h3>
+            <ol class="itinerary-list itinerary-list--birthday" id="birthday-activities-list"></ol>
+          </div>
+
+          <!-- Birthday Photo Slots -->
+          <div class="sub-block" data-block="birthday-photos">
+            <h3 class="sub-heading">Birthday Keepsakes</h3>
+            <div class="photo-grid" id="birthday-photos-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: COMBINED CELEBRATION TIMELINE & PRACTICAL VENUE DETAILS
+         ==================================================================== -->
+    <section id="details" class="celebration-section section-details" aria-labelledby="details-heading">
+      <div class="container">
+        <div class="details-card">
+          <header class="section-header section-header--center">
+            <p class="eyebrow eyebrow--gold" data-bind="sharedDetails.sectionLabel">Day-Of Guide</p>
+            <h2 id="details-heading" class="section-title" data-bind="sharedDetails.title">Celebration Timeline &amp; Venue Details</h2>
+            <p class="invitation-copy" data-bind="sharedDetails.subtitle">
+              One warm venue hosting our afternoon first birthday followed seamlessly by our evening engagement festivities.
+            </p>
+          </header>
+
+          <div class="details-layout">
+            <div class="details-timeline-col" data-block="shared-timeline">
+              <h3 class="sub-heading">Combined Schedule</h3>
+              <ol class="combined-timeline" id="shared-timeline-list"></ol>
+            </div>
+
+            <div class="details-venue-col">
+              <div class="venue-overview-card">
+                <div class="meta-card-head">
+                  <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11Z" />
+                    <circle cx="12" cy="10" r="2.3" />
+                  </svg>
+                  <h3 class="sub-heading sub-heading--inline">Venue &amp; Arrival</h3>
+                </div>
+                <p class="venue-overview-name" data-bind="sharedDetails.venueOverview.name">Venue Name · Celebration Estate</p>
+                <p class="venue-overview-address" data-bind="sharedDetails.venueOverview.address">123 Celebration Avenue, Neighborhood, City</p>
+                <p class="venue-overview-parking" data-bind="sharedDetails.venueOverview.parkingNote">
+                  Complimentary valet and family parking available at the Main Gate.
+                </p>
+                <div class="meta-map-slot" data-map-slot="shared"></div>
+              </div>
+
+              <div class="practical-notes-wrap" data-block="practical-notes">
+                <h3 class="sub-heading">Guest Hospitality Notes</h3>
+                <dl class="practical-notes-list" id="practical-notes-list"></dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: CLOSING BLESSINGS
+         ==================================================================== -->
+    <section id="closing" class="celebration-section section-closing" aria-labelledby="closing-heading">
+      <div class="container">
+        <div class="closing-card">
+          <svg class="closing-crest" width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <circle cx="22" cy="22" r="20" fill="#FDF7E7" stroke="#D4AF37" stroke-width="1.2" />
+            <path d="M22 10l2.2 5.2 5.6.8-4 3.9.9 5.5-4.7-2.6-4.7 2.6.9-5.5-4-3.9 5.6-.8L22 10Z" fill="#9D174D" fill-opacity="0.88" />
+          </svg>
+          <h2 id="closing-heading" class="closing-headline" data-bind="closing.headline">Your Presence Is Our Greatest Gift</h2>
+          <p class="closing-message" data-bind="closing.message">
+            Thank you for filling our family's milestones with love, laughter, and blessings.
+          </p>
+          <p class="closing-signature" data-bind="closing.hostsSignature">With Love, The [Family Last Name] Family</p>
+          <p class="closing-contact" data-bind="closing.contactNote">For travel or arrival assistance, please reach out to [Family Contact Name &amp; Number].</p>
+
+          <a class="back-to-top-btn" href="#hero">
+            <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7" />
+            </svg>
+            <span>Back to Top</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">Dual-Celebration Family Invitation</p>
+    </div>
+  </footer>
+</body>
+</html>

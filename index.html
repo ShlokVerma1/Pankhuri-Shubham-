@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Pankhuri &amp; Shubham, Vanya turns one</title>
+  <meta name="claude:search" content="A scrolling family invitation for an engagement and a first birthday held on the same day. As the guest scrolls, two hands with henna and bangles slide in from the sides and meet over a ring, then rise together to bless a baby's photo. Deep wine and marigold colours, a hanging marigold garland, an arched photo frame and a countdown to the date." />
+  <meta name="theme-color" content="#4a0d26" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Lora:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- 1. Hero -->
+  <header class="hero" id="top">
+    <svg class="toran" id="toran" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMin meet" aria-hidden="true"></svg>
+    <div class="hero-in">
+      <p class="lead"><strong>Two celebrations</strong>, one day</p>
+      <h1 class="name" data-bind="couple">Pankhuri <span class="and">&amp;</span> Shubham</h1>
+      <p class="amp">are getting <strong>engaged</strong>, and</p>
+      <p class="name name-b" data-bind="baby">Vanya Verma</p>
+      <p class="amp"><strong>turns one</strong></p>
+      <p class="date-pill" data-bind="date">Saturday, 23 January 2027</p>
+      <p class="place" id="heroPlace">The Grand Empire, Patna</p>
+      <a class="cue" href="#story">Scroll to begin<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+    </div>
+  </header>
+
+  <!-- 2. Scroll story: hands meet, then bless -->
+  <section class="story" id="story" aria-label="The engagement and the first birthday">
+    <div class="stage" id="stage">
+      <div class="bg bg-e"></div>
+      <div class="bg bg-b" id="bgB"></div>
+      <svg class="mandala" id="mandala" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+      <div class="halo" id="halo" aria-hidden="true"><i></i></div>
+      <div class="glow" id="glow" aria-hidden="true"></div>
+
+      <div class="cap cap-e" id="capE">
+        <p class="lead">The <strong>engagement</strong> of</p>
+        <h2 class="name" data-bind="couple">Pankhuri <span class="and">&amp;</span> Shubham</h2>
+      </div>
+
+      <div class="frame" id="frame">
+        <figure class="pic pic-e" id="picE">
+          <svg class="ph" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <radialGradient id="phE" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#9b1f50"/><stop offset="1" stop-color="#4a0d26"/></radialGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#phE)"/>
+            <g fill="none" stroke="#f2c14e" stroke-width="7">
+              <ellipse cx="128" cy="215" rx="46" ry="46"/>
+              <ellipse cx="172" cy="215" rx="46" ry="46"/>
+            </g>
+            <path d="M128 160l10 10-10 12-10-12z" fill="#fff6e0" stroke="#f2c14e" stroke-width="3"/>
+            <g fill="#f29e0c"><circle cx="40" cy="330" r="14"/><circle cx="260" cy="330" r="14"/><circle cx="72" cy="356" r="10"/><circle cx="228" cy="356" r="10"/></g>
+          </svg>
+        </figure>
+        <figure class="pic pic-b" id="picB">
+          <svg class="ph" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="phB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9df"/><stop offset="1" stop-color="#f8b9a7"/></linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#phB)"/>
+            <rect x="80" y="250" width="140" height="70" rx="12" fill="#fff8f1"/>
+            <rect x="80" y="250" width="140" height="18" rx="9" fill="#f2a516"/>
+            <rect x="60" y="312" width="180" height="16" rx="8" fill="#c7466b"/>
+            <path d="M150 150c0 0 14 22 14 50h-28c0-28 14-50 14-50z" fill="#8c1d4a"/>
+            <rect x="141" y="196" width="18" height="56" rx="4" fill="#fff"/>
+            <path d="M150 128c8 10 8 20 0 24-8-4-8-14 0-24z" fill="#f2a516"/>
+            <g fill="#c7466b"><circle cx="58" cy="90" r="6"/><circle cx="240" cy="70" r="5"/><circle cx="250" cy="180" r="7"/><circle cx="46" cy="200" r="5"/></g>
+          </svg>
+        </figure>
+      </div>
+
+      <div class="cap cap-b" id="capB">
+        <p class="lead">and the <strong>first birthday</strong> of</p>
+        <h2 class="name" data-bind="babyFull">Vanya Verma</h2>
+        <p class="sub">She <strong>turns one</strong>, with all our <strong>blessings</strong></p>
+      </div>
+
+      <!-- engagement ring at the meeting point -->
+      <svg class="ring" id="ring" viewBox="0 0 80 80" aria-hidden="true">
+        <g stroke="#ffe7a3" stroke-width="2" stroke-linecap="round"><path d="M40 2v8M14 12l6 6M66 12l-6 6M4 34h8M68 34h8"/></g>
+        <ellipse cx="40" cy="52" rx="20" ry="11" fill="none" stroke="#e9b949" stroke-width="6"/>
+        <ellipse cx="40" cy="50" rx="20" ry="11" fill="none" stroke="#fff1c2" stroke-width="1.5" opacity=".8"/>
+        <path d="M40 22l11 10-11 12-11-12z" fill="#f3fbff" stroke="#e9b949" stroke-width="2"/>
+        <path d="M29 32h22M40 22v22" stroke="#b9d6e8" stroke-width="1"/>
+      </svg>
+
+      <!-- the two hands are drawn by app.js: bride from the left, groom from the right -->
+      <svg class="hand" id="handL" viewBox="0 0 600 260" aria-hidden="true"></svg>
+      <svg class="hand" id="handR" viewBox="0 0 600 260" aria-hidden="true"></svg>
+      <div class="sparks" id="sparks" aria-hidden="true"></div>
+
+      <div class="petals" id="petals" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 3. Save the date -->
+  <section class="save" id="date" aria-labelledby="saveTitle">
+    <div class="save-in">
+      <p class="lead">Save the date</p>
+      <h2 class="big" id="saveTitle"><span class="d">23</span> January <span class="y">2027</span></h2>
+      <p class="day"><strong>Saturday</strong></p>
+      <ol class="count" id="count" aria-label="Time left until the celebration">
+        <li><b id="cD">--</b><span>days</span></li>
+        <li><b id="cH">--</b><span>hours</span></li>
+        <li><b id="cM">--</b><span>minutes</span></li>
+        <li><b id="cS">--</b><span>seconds</span></li>
+      </ol>
+      <dl class="info">
+        <div class="venue"><dt>Venue</dt><dd id="venue">
+          <strong id="venueName">The Grand Empire</strong>
+          <span class="addr" id="venueAddr">Bailey Rd, opp. pillar no 65, near IGIMS Hospital, Raja Bazar, Sheikhpura, Patna, Bihar 800014</span>
+          <a class="map" id="venueMap" href="https://www.google.com/maps/place/THE+GRAND+EMPIRE/@25.6048136,85.0879607,17z" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Get directions</a>
+        </dd></div>
+        <div><dt>Details</dt><dd id="details">Will be shared soon</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 4. Closing -->
+  <footer class="foot">
+    <p class="hosts" data-bind="hosts">With love, the Verma family</p>
+    <p class="small">We would love to have you with us for <strong>both</strong>.</p>
+  </footer>
+
+  <script src="./invitation-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
