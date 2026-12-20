@@ -1,0 +1,19 @@
+# Netlify settings for the invitation.
+# There is nothing to compile: the "build" just copies the files guests need
+# into dist/, so tests, the backup folder and notes are never published.
+
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp -R index.html styles.css app.js invitation-data.js favicon.svg photos dist/"
+  publish = "dist"
+
+# Photos rarely change: let phones keep them for a day.
+[[headers]]
+  for = "/photos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
